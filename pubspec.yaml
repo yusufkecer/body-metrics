@@ -27,7 +27,7 @@ dependencies:
   injectable: ^3.0.0
   introduction_screen: ^4.0.0
   json_annotation: ^4.11.0
-  logger: ^2.7.0
+  logger: ^2.8.0
   lottie: ^3.5.1
   sqflite: ^2.4.3
 
